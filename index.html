@@ -186,6 +186,20 @@ nav .btn{min-height:44px;padding:8px 18px;font-size:16px}
 .alerta p b{color:var(--tinta)}
 @media(max-width:760px){.passos,.alerta{grid-template-columns:minmax(0,1fr)}}
 
+/* ajuda */
+.socorro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:36px}
+.socorro p b{color:var(--tinta)}
+.conte{margin-top:22px;color:var(--cinza)}
+.conte a,.alerta p a{color:var(--marca);font-weight:600}
+.certo{background:var(--mata);color:#fff;border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:14px}
+.certo h3{font-size:clamp(22px,2vw,27px);letter-spacing:-.01em}
+.certo p{color:#dcefe2}
+.certo .chave{color:#fff;font-weight:700;font-size:18px;line-height:1.35;overflow-wrap:anywhere;user-select:all;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
+.certo .de{margin-top:-10px;font-size:15.5px}
+.certo .aviso:empty{display:none}
+.certo :focus-visible{outline-color:var(--ouro)}
+@media(max-width:860px){.socorro{grid-template-columns:minmax(0,1fr)}}
+
 /* perguntas */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,80px)}
 details{border-top:1px solid var(--linha)}
@@ -231,6 +245,7 @@ footer a:not(.marca){padding:10px 0}
       <a href="#calculadora">Calculadora</a>
       <a href="#privacidade">Privacidade</a>
       <a href="#instalar">Instalar</a>
+      <a href="#ajuda">Ajuda</a>
       <a href="#perguntas">Perguntas</a>
     </div>
     <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">Baixar</a>
@@ -388,7 +403,7 @@ footer a:not(.marca){padding:10px 0}
       <li><h3>Comece</h3><p>Cadastre um cliente e lance o primeiro empréstimo. O programa já calcula o resto.</p></li>
     </ol>
     <div class="alerta">
-      <div><h3>Apareceu “O Windows protegeu o computador”?</h3><p>O instalador ainda não tem assinatura digital, por isso o Windows avisa. Para continuar, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p></div>
+      <div><h3>O Windows mostrou um aviso?</h3><p>É esperado, porque o programa ainda não é certificado. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Se não resolver, veja a <a href="#ajuda">ajuda da instalação</a>.</p></div>
       <a class="btn" style="background:var(--folha);color:#fff" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
         Baixar para Windows
@@ -397,7 +412,34 @@ footer a:not(.marca){padding:10px 0}
   </div>
 </section>
 
-<section class="faixa" id="perguntas">
+<section class="faixa" id="ajuda">
+  <div class="in">
+    <h2>Deu erro na instalação?</h2>
+    <p class="sub">Escolha o que apareceu na sua tela.</p>
+    <div class="socorro">
+      <div>
+        <details open><summary>“O Windows protegeu o computador”</summary><p>Na tela azul, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Isso só precisa ser feito ao abrir o instalador.</p></details>
+        <details><summary>O navegador não deixou baixar</summary><p>Abra a lista de downloads do navegador, clique nos três pontinhos ao lado do arquivo e escolha <b>Manter</b>. O nome da opção muda um pouco no Edge e no Chrome.</p></details>
+        <details><summary>O Windows bloqueou e não dá opção de continuar</summary><p>É o Controle Inteligente de Aplicativos, que vem ligado em alguns computadores com Windows 11. Ele barra programas sem certificado e não permite liberar um só. Por enquanto, a saída é usar o programa em outro computador.</p></details>
+        <details><summary>O antivírus acusou o arquivo</summary><p>Confira se você baixou pelo botão deste site. Se o arquivo veio de outro lugar, apague e baixe aqui. Se veio daqui e o aviso continua, não force a instalação: conte para nós o nome do antivírus e a mensagem.</p></details>
+        <details><summary>O instalador diz que o programa está aberto</summary><p>Feche o Meus Empréstimos e clique em tentar de novo. Se não achar a janela, reinicie o computador e abra o instalador outra vez.</p></details>
+        <details><summary>O instalador diz que não funciona neste computador</summary><p>O programa precisa do Windows 10 ou 11 de 64 bits. Para conferir, abra Configurações, Sistema, Sobre e veja a linha Tipo de sistema.</p></details>
+        <p class="conte">Seu erro não está aqui? <a href="https://github.com/saconi/meus-emprestimos/issues/new" rel="noopener">Conte o que aconteceu no GitHub</a>. Precisa de uma conta grátis, e a mensagem fica pública: não escreva dados dos seus clientes.</p>
+      </div>
+      <aside class="certo">
+        <h3>O programa ainda não é certificado</h3>
+        <p>O Windows desconfia de programas sem certificado digital, que confirma quem é o autor. Ele é pago e precisa ser renovado. O Meus Empréstimos é gratuito e ainda não tem um, por isso o aviso aparece.</p>
+        <p>Se quiser apoiar o projeto, contribua com qualquer valor pelo Pix. É opcional.</p>
+        <p class="chave num">6f8ff83b-ae0a-40cc-9b0c-b28016c027b9</p>
+        <p class="de">Favorecido: Rafael Saconi</p>
+        <button class="btn ouro" type="button" data-pix="aviso-ajuda">Copiar chave Pix</button>
+        <p class="aviso" id="aviso-ajuda" role="status"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="faixa menta" id="perguntas">
   <div class="in faq">
     <h2>Perguntas frequentes</h2>
     <div>
@@ -407,12 +449,11 @@ footer a:not(.marca){padding:10px 0}
       <details><summary>Perco meus dados quando atualizo?</summary><p>Não. Instale a versão nova por cima da antiga. Os dados ficam em outra pasta, e nem desinstalar o programa apaga eles.</p></details>
       <details><summary>Funciona no celular ou no Mac?</summary><p>Não. O programa é só para Windows 10 e 11 de 64 bits.</p></details>
       <details><summary>A senha protege o arquivo dos dados?</summary><p>Ela tranca a tela do programa, mas não criptografa o arquivo. Se outras pessoas usam o computador, proteja também o seu usuário do Windows com senha.</p></details>
-      <details><summary>O Windows bloqueou e não mostrou “Executar assim mesmo”. O que é?</summary><p>É o Controle Inteligente de Aplicativos, presente em alguns computadores com Windows 11. Ele pode barrar programas sem assinatura digital, como este, sem dar opção de continuar.</p></details>
     </div>
   </div>
 </section>
 
-<section class="faixa menta" id="apoie">
+<section class="faixa" id="apoie">
   <div class="in apoio">
     <div>
       <h2>Ajudou você? Apoie o projeto.</h2>
@@ -420,7 +461,7 @@ footer a:not(.marca){padding:10px 0}
     </div>
     <div class="pix">
       <dl><dt>Chave Pix aleatória</dt><dd class="chave num">6f8ff83b-ae0a-40cc-9b0c-b28016c027b9</dd><dt>Favorecido</dt><dd>Rafael Saconi</dd></dl>
-      <button class="btn" type="button" id="copiar">Copiar chave Pix</button>
+      <button class="btn" type="button" data-pix="copiado">Copiar chave Pix</button>
       <p id="copiado" role="status"></p>
     </div>
   </div>
@@ -574,12 +615,13 @@ footer a:not(.marca){padding:10px 0}
     })
     .catch(() => {});
 
-  $('copiar').addEventListener('click', async () => {
+  document.querySelectorAll('[data-pix]').forEach(b => b.addEventListener('click', async () => {
+    const aviso = $(b.dataset.pix);
     try {
       await navigator.clipboard.writeText('6f8ff83b-ae0a-40cc-9b0c-b28016c027b9');
-      $('copiado').textContent = 'Chave copiada. Cole no aplicativo do seu banco.';
-    } catch { $('copiado').textContent = 'Não deu para copiar. Selecione a chave acima e copie.'; }
-  });
+      aviso.textContent = 'Chave copiada. Cole no aplicativo do seu banco.';
+    } catch { aviso.textContent = 'Não deu para copiar. Selecione a chave acima e copie.'; }
+  }));
   $('mandar').addEventListener('click', async e => {
     const botao = e.currentTarget, url = location.href.split('#')[0];
     try {
