@@ -79,7 +79,6 @@ nav .btn{min-height:44px;padding:8px 18px;font-size:16px}
 .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .abre .ficha{margin-top:14px;font-size:15.5px;color:#c6e2cf}
 .ficha b{display:block;margin-top:4px;color:#fff;font-size:18px}
-.ficha b[hidden]{display:none}
 .palco{position:relative;z-index:1;margin-top:clamp(32px,4.4vw,60px);padding-bottom:clamp(20px,3vw,44px)}
 .janela{border-radius:clamp(8px,1.2vw,16px);box-shadow:0 0 0 1px rgba(6,32,17,.18),0 2px 4px rgba(6,32,17,.16),0 28px 60px -12px rgba(6,32,17,.5)}
 .palco .grande{width:88%}
@@ -251,7 +250,7 @@ footer a:not(.marca){padding:10px 0}
           </a>
           <a class="btn vazado" href="#telas">Ver o programa</a>
         </div>
-        <p class="ficha">Versão 2.0.1, 36 MB, para Windows 10 e 11 de 64 bits<b id="baixados" class="num" hidden></b></p>
+        <p class="ficha">Versão 2.0.1, 36 MB, para Windows 10 e 11 de 64 bits<b id="baixados" class="num">Novo: versão 2.0. Seja um dos primeiros a usar.</b></p>
         <div class="celular">
           <span>Está no celular? Mande o link para abrir no computador.</span>
           <button type="button" id="mandar">Enviar link</button>
@@ -564,15 +563,14 @@ footer a:not(.marca){padding:10px 0}
   $('soma').addEventListener('click', () => mudar(1));
   calcular();
 
-  // Total real de downloads do instalador, contado pelo GitHub. Só aparece a partir de MINIMO.
-  const MINIMO = 100;
+  // Total real de downloads do instalador, contado pelo GitHub. A partir de MINIMO, entra no lugar do aviso de novidade.
+  const MINIMO = 30;
   fetch('https://api.github.com/repos/saconi/meus-emprestimos/releases?per_page=100')
     .then(r => r.ok ? r.json() : [])
     .then(versoes => {
       const total = versoes.flatMap(v => v.assets).filter(a => a.name.endsWith('.exe')).reduce((n, a) => n + a.download_count, 0);
       if (total < MINIMO) return;
       $('baixados').textContent = total.toLocaleString('pt-BR') + ' downloads';
-      $('baixados').hidden = false;
     })
     .catch(() => {});
 
