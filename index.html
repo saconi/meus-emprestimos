@@ -276,7 +276,7 @@ footer a:not(.marca){padding:10px 0}
             Baixar para Android
           </a>
         </div>
-        <p class="ficha">Windows 10 e 11 de 64 bits: versão 2.0.1, 36 MB.<br>Android 8 ou mais novo: versão 1.0.0, 1,5 MB.<b id="baixados" class="num">Novo: agora também para Android.</b></p>
+        <p class="ficha">Windows 10 e 11 de 64 bits: versão 2.0.1, 36 MB.<br>Android 8 ou mais novo: versão 1.0.1, 1,5 MB.<b id="baixados" class="num">Novo: agora também para Android.</b></p>
         <div class="celular">
           <span>Quer usar no computador? Mande o link para lá.</span>
           <button type="button" id="mandar">Enviar link</button>
@@ -487,7 +487,7 @@ footer a:not(.marca){padding:10px 0}
       <details open><summary>É gratuito mesmo?</summary><p>Sim. Não tem mensalidade, prazo de teste nem função bloqueada. Quem quiser pode contribuir pelo Pix, mas o programa é igual para todos.</p></details>
       <details><summary>Precisa de internet?</summary><p>Só para baixar. Depois de instalado, o programa funciona sem internet.</p></details>
       <details><summary>E se eu trocar de computador ou de celular?</summary><p>No aparelho antigo, abra Configurações (Ajustes, no celular) e use Fazer backup. No novo, instale o programa e use Restaurar backup com esse arquivo.</p></details>
-      <details><summary>Perco meus dados quando atualizo?</summary><p>Não. Instale a versão nova por cima da antiga. No Windows, nem desinstalar o programa apaga os dados. No celular, desinstalar apaga tudo: faça um backup antes.</p></details>
+      <details><summary>Perco meus dados quando atualizo?</summary><p>Não. Instale a versão nova por cima da antiga. No Windows, nem desinstalar o programa apaga os dados. No celular, desinstalar apaga tudo o que está no app: faça um backup antes.</p></details>
       <details><summary>Funciona no iPhone ou no Mac?</summary><p>Não. O programa é para Windows 10 e 11 de 64 bits e para celulares com Android 8 ou mais novo.</p></details>
       <details><summary>O celular e o computador mostram os mesmos dados?</summary><p>Não sozinhos, porque nada passa pela internet. Faça o backup em um e restaure no outro. Restaurar troca tudo o que está no aparelho pelo que está no arquivo, então lance sempre no mesmo aparelho e use o outro para consultar.</p></details>
       <details><summary>A senha protege o arquivo dos dados?</summary><p>Ela tranca a tela do programa, mas não criptografa o arquivo. Se outras pessoas usam o aparelho, proteja também o seu usuário do Windows ou a tela do celular com senha.</p></details>
@@ -539,7 +539,7 @@ footer a:not(.marca){padding:10px 0}
   $('fatos').innerHTML = [
     ['Os dados ficam no seu aparelho', 'O programa não envia clientes, valores nem empréstimos para nós.'],
     ['Sem conta e sem cadastro', 'Não pedimos nome, e-mail nem telefone. É só instalar e usar.'],
-    ['Backup onde você quiser', 'Escolha uma pasta do Google Drive, do OneDrive ou de um HD externo. No Windows, o programa grava uma cópia nela ao abrir e ao fechar. No celular, você faz o backup com um toque.'],
+    ['Backup onde você quiser', 'Escolha uma pasta do Google Drive, do OneDrive ou de um HD externo. No Windows, o programa grava uma cópia nela ao abrir e ao fechar. No celular, ligue o backup automático nos Ajustes e o app atualiza o mesmo arquivo a cada mudança.'],
   ].map(([t, d]) => `<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
 
   // Passeio pelas telas
