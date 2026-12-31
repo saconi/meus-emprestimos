@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meus Empréstimos</title>
-<meta name="claude:search" content="Site de download do Meus Empréstimos, programa gratuito para Windows e Android que controla empréstimos, juros, parcelas e pagamentos. Página verde com fotos grandes do programa em tema claro e escuro, uma calculadora de juros simples que funciona na página, explicação de privacidade e backup, passos de instalação, perguntas frequentes e contribuição opcional por Pix. Landing page de software.">
-<meta name="description" content="Programa gratuito para Windows e Android que calcula juros, controla parcelas e mostra quem cobrar hoje. Sem cadastro e sem internet: seus dados ficam só no seu aparelho.">
+<meta name="claude:search" content="Site de download do Meus Empréstimos, programa gratuito para Windows e Android que controla empréstimos, juros, parcelas e pagamentos. Página verde com fotos grandes do programa em tema claro e escuro, uma calculadora de juros simples que funciona na página, explicação da conta, da privacidade e da cópia dos dados, passos de instalação, perguntas frequentes e contribuição opcional por Pix. Landing page de software.">
+<meta name="description" content="Programa gratuito para Windows e Android que calcula juros, controla parcelas e mostra quem cobrar hoje. Seus dados ficam salvos na sua conta e você entra de qualquer computador ou celular.">
 <meta name="theme-color" content="#0e5a2d">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://meusemprestimosapp.com.br/">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Meus Empréstimos: programa gratuito para Windows e Android">
-<meta property="og:description" content="Calcula juros, controla parcelas e mostra quem cobrar hoje. Sem cadastro e sem internet.">
+<meta property="og:description" content="Calcula juros, controla parcelas e mostra quem cobrar hoje. Seus dados ficam salvos na sua conta, no computador e no celular.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316783c'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3ER$%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="imagens/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -181,6 +181,7 @@ nav .btn{min-height:44px;padding:8px 18px;font-size:16px}
 .fatos svg{width:26px;height:26px;fill:none;stroke:var(--ouro);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .fatos p{color:#d3e9da;margin-top:2px}
 .fatos h3{font-size:19px}
+details p a{color:var(--marca);font-weight:600}
 @media(max-width:860px){.priv{grid-template-columns:minmax(0,1fr)}}
 
 /* instalar */
@@ -265,7 +266,7 @@ footer a:not(.marca){padding:10px 0}
     <div class="abre">
       <h1>Saiba quem deve, quanto deve e quando vence.</h1>
       <div>
-        <p>O Meus Empréstimos calcula os juros, controla as parcelas e mostra quem cobrar hoje. É gratuito, para Windows e Android, sem cadastro e sem mensalidade.</p>
+        <p>O Meus Empréstimos calcula os juros, controla as parcelas e mostra quem cobrar hoje. Você cria sua conta e entra do computador ou do celular. É gratuito, sem mensalidade.</p>
         <div class="acoes">
           <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
@@ -276,7 +277,7 @@ footer a:not(.marca){padding:10px 0}
             Baixar para Android
           </a>
         </div>
-        <p class="ficha">Windows 10 e 11 de 64 bits: versão 2.0.1, 36 MB.<br>Android 8 ou mais novo: versão 1.0.1, 1,5 MB.<b id="baixados" class="num">Novo: agora também para Android.</b></p>
+        <p class="ficha">Windows 10 e 11 de 64 bits: versão 3.0.0, 36 MB.<br>Android 8 ou mais novo: versão 2.0.0.<b id="baixados" class="num">Novo: a mesma conta no computador e no celular.</b></p>
         <div class="celular">
           <span>Quer usar no computador? Mande o link para lá.</span>
           <button type="button" id="mandar">Enviar link</button>
@@ -312,14 +313,14 @@ footer a:not(.marca){padding:10px 0}
 
 <section class="faixa verde" id="celular">
   <div class="in">
-    <h2>Agora também no celular Android</h2>
-    <p class="sub">As mesmas contas e o mesmo visual, na sua mão. Funciona sem internet e nem pede permissão para usá-la.</p>
+    <h2>Seus dados vão com você</h2>
+    <p class="sub">Crie sua conta e tudo fica salvo no servidor. O que você anota no celular aparece no computador, e o contrário também. Trocou de aparelho? Entre com seu e-mail e senha, e seus clientes e empréstimos voltam. Sem internet, dá para continuar usando: as mudanças são enviadas quando a conexão voltar.</p>
     <ul class="fones">
       <li><img src="imagens/celular-inicio.png" width="540" height="1200" loading="lazy" alt="Tela inicial no celular: total a receber, valor em atraso e gráfico de lucro por mês"><h3>Lembrete de manhã</h3><p>Ligue nos Ajustes e o celular avisa quantas cobranças vencem, sem mostrar nomes.</p></li>
       <li><img src="imagens/celular-detalhes.png" width="540" height="1200" loading="lazy" alt="Detalhes de um empréstimo no celular, com o botão Lembrar pelo WhatsApp"><h3>Cobrança pelo WhatsApp</h3><p>Um toque abre a conversa com a mensagem pronta. Você confere e decide se envia.</p></li>
       <li><img src="imagens/celular-relatorios.png" width="540" height="1200" loading="lazy" alt="Relatórios no celular em tema escuro, com o lucro de cada mês"><h3>Senha ou digital</h3><p>Tranque o app com senha e, no Android 11 ou mais novo, abra com a digital.</p></li>
     </ul>
-    <p class="exemplo">Os dois não sincronizam sozinhos: para levar os dados de um para o outro, use Fazer backup e Restaurar backup. Fotos com nomes e valores inventados.</p>
+    <p class="exemplo">Use a mesma conta no programa para Windows e no app para Android. Fotos com nomes e valores inventados.</p>
   </div>
 </section>
 
@@ -390,7 +391,7 @@ footer a:not(.marca){padding:10px 0}
       <h2>Seus clientes não são da conta de mais ninguém</h2>
       <ul class="fatos" id="fatos"></ul>
     </div>
-    <svg viewBox="0 0 600 520" role="img" aria-label="Seus dados ficam no seu aparelho; a cópia vai para a pasta que você escolher">
+    <svg viewBox="0 0 600 520" role="img" aria-label="Seu aparelho envia os dados para a sua conta no servidor, trancada com a sua senha">
       <defs><clipPath id="tl"><rect x="66" y="66" width="378" height="222" rx="6"/></clipPath></defs>
       <ellipse cx="280" cy="406" rx="262" ry="20" fill="#0a4422"/>
       <path d="M210 304h90l14 78H196z" fill="#9cc3aa"/><path d="M255 304h45l14 78h-59z" fill="#7dab8e"/>
@@ -413,7 +414,7 @@ footer a:not(.marca){padding:10px 0}
       <path d="M392 296a14 14 0 0 1 14-14h46l18 20h94a14 14 0 0 1 14 14v96H392z" fill="#d9a92f"/>
       <path d="M392 330a12 12 0 0 1 12-12h162a12 12 0 0 1 12 12v86a14 14 0 0 1-14 14H406a14 14 0 0 1-14-14z" fill="#f7cd57"/>
       <path d="M463 366v-10a22 22 0 0 1 44 0v10" fill="none" stroke="#14452a" stroke-width="7"/><rect x="452" y="364" width="66" height="46" rx="9" fill="#14452a"/><circle cx="485" cy="387" r="6" fill="#f7cd57"/>
-      <g fill="#fff" font-family="Figtree,Segoe UI,sans-serif" font-weight="700" font-size="21" text-anchor="middle"><text x="255" y="456">Seu aparelho</text><text x="485" y="468">A pasta que</text><text x="485" y="494">você escolher</text></g>
+      <g fill="#fff" font-family="Figtree,Segoe UI,sans-serif" font-weight="700" font-size="21" text-anchor="middle"><text x="255" y="456">Seu aparelho</text><text x="485" y="468">Sua conta</text><text x="485" y="494">no servidor</text></g>
     </svg>
   </div>
 </section>
@@ -438,7 +439,7 @@ footer a:not(.marca){padding:10px 0}
     <ol class="passos">
       <li><h3>Baixe</h3><p>Abra este site no celular, toque em Baixar para Android e, se o navegador perguntar, confirme o download.</p></li>
       <li><h3>Permita</h3><p>Abra o arquivo MeusEmprestimos.apk. O Android vai pedir para permitir instalações do navegador: toque em Configurações, ligue a chave e volte.</p></li>
-      <li><h3>Instale</h3><p>Toque em Instalar e depois em Abrir. Se quiser, desligue a permissão do navegador em seguida.</p></li>
+      <li><h3>Instale</h3><p>Toque em Instalar, depois em Abrir, e crie sua conta com e-mail e senha. Se quiser, desligue a permissão do navegador em seguida.</p></li>
     </ol>
     <div class="alerta">
       <div><h3>O Android mostrou um aviso?</h3><p>Ele avisa porque o app vem deste site, e não da Play Store. Baixe só por aqui. Se não resolver, veja a <a href="#ajuda">ajuda da instalação</a>.</p></div>
@@ -485,11 +486,14 @@ footer a:not(.marca){padding:10px 0}
     <h2>Perguntas frequentes</h2>
     <div>
       <details open><summary>É gratuito mesmo?</summary><p>Sim. Não tem mensalidade, prazo de teste nem função bloqueada. Quem quiser pode contribuir pelo Pix, mas o programa é igual para todos.</p></details>
-      <details><summary>Precisa de internet?</summary><p>Só para baixar. Depois de instalado, o programa funciona sem internet.</p></details>
-      <details><summary>E se eu trocar de computador ou de celular?</summary><p>No aparelho antigo, abra Configurações (Ajustes, no celular) e use Fazer backup. No novo, instale o programa e use Restaurar backup com esse arquivo.</p></details>
-      <details><summary>Perco meus dados quando atualizo?</summary><p>Não. Instale a versão nova por cima da antiga. No Windows, nem desinstalar o programa apaga os dados. No celular, desinstalar apaga tudo o que está no app: faça um backup antes.</p></details>
+      <details><summary>Precisa de internet?</summary><p>Para criar a conta, entrar e salvar no servidor. Depois de entrar, você pode usar sem internet, no computador e no celular: as mudanças são enviadas quando a conexão voltar.</p></details>
+      <details><summary>Vocês veem os dados dos meus clientes?</summary><p>Não olhamos nem compartilhamos. Os dados ficam em servidores do Google contratados para isso, e só quem entra na sua conta os vê no programa. Como em outros serviços online, quem administra o servidor tem meios técnicos de acesso, e o nosso compromisso é não usar isso para ver seus dados.</p></details>
+      <details><summary>Esqueci a senha da conta. E agora?</summary><p>Na tela de entrada, digite seu e-mail e toque em Esqueci a senha. Você recebe uma mensagem para criar outra, e seus dados continuam lá.</p></details>
+      <details><summary>Como excluo minha conta?</summary><p>No app, abra Ajustes, Sua conta, e toque em Excluir conta. Seu cadastro e seus dados são apagados do servidor e do celular, e não dá para desfazer. <a href="excluir-conta.html">Veja o passo a passo</a>.</p></details>
+      <details><summary>E se eu trocar de computador ou de celular?</summary><p>Instale no aparelho novo e entre na sua conta: os dados aparecem sozinhos.</p></details>
+      <details><summary>Perco meus dados quando atualizo?</summary><p>Não. Instale a versão nova por cima da antiga. O que já foi enviado continua na sua conta, mesmo se você desinstalar. Se você usava a versão sem conta, instale a nova por cima, sem desinstalar: ela oferece levar seus dados para a conta.</p></details>
       <details><summary>Funciona no iPhone ou no Mac?</summary><p>Não. O programa é para Windows 10 e 11 de 64 bits e para celulares com Android 8 ou mais novo.</p></details>
-      <details><summary>O celular e o computador mostram os mesmos dados?</summary><p>Não sozinhos, porque nada passa pela internet. Faça o backup em um e restaure no outro. Restaurar troca tudo o que está no aparelho pelo que está no arquivo, então lance sempre no mesmo aparelho e use o outro para consultar.</p></details>
+      <details><summary>O celular e o computador mostram os mesmos dados?</summary><p>Sim, se você entrar com a mesma conta nos dois. Com internet, o que muda em um aparece no outro em cerca de um minuto, com o programa aberto.</p></details>
       <details><summary>A senha protege o arquivo dos dados?</summary><p>Ela tranca a tela do programa, mas não criptografa o arquivo. Se outras pessoas usam o aparelho, proteja também o seu usuário do Windows ou a tela do celular com senha.</p></details>
     </div>
   </div>
@@ -528,6 +532,8 @@ footer a:not(.marca){padding:10px 0}
     <a class="marca" href="#topo">Meus Empréstimos</a>
     <span>Desenvolvido por Rafael Saconi</span>
     <span>© 2026</span>
+    <a href="privacidade.html">Privacidade</a>
+    <a href="excluir-conta.html">Excluir conta</a>
     <a href="#apoie">Apoiar pelo Pix</a>
   </div>
 </footer>
@@ -537,9 +543,11 @@ footer a:not(.marca){padding:10px 0}
   const $ = id => document.getElementById(id);
 
   $('fatos').innerHTML = [
-    ['Os dados ficam no seu aparelho', 'O programa não envia clientes, valores nem empréstimos para nós.'],
-    ['Sem conta e sem cadastro', 'Não pedimos nome, e-mail nem telefone. É só instalar e usar.'],
-    ['Backup onde você quiser', 'Escolha uma pasta do Google Drive, do OneDrive ou de um HD externo. No Windows, o programa grava uma cópia nela ao abrir e ao fechar. No celular, ligue o backup automático nos Ajustes e o app atualiza o mesmo arquivo a cada mudança.'],
+    ['Não olhamos nem compartilhamos seus dados', 'Seus clientes e empréstimos servem só para o app funcionar para você. Não vendemos dados nem mostramos anúncios. Veja a <a href="privacidade.html">Política de privacidade</a>.'],
+    ['Cada conta vê só o que é dela', 'O servidor só entrega os dados a quem entrou na conta. Eles viajam e ficam guardados com criptografia, nos servidores do Google.'],
+    ['Você pode excluir a conta', 'No app, em Ajustes, Sua conta. Isso apaga seu cadastro e seus dados do servidor e do celular. <a href="excluir-conta.html">Veja como</a>.'],
+    ['Uma conta para o computador e o celular', 'Entre com o mesmo e-mail e senha no Windows e no Android e veja os mesmos clientes e empréstimos.'],
+    ['Uma cópia só sua, onde você quiser', 'Use Exportar meus dados, nos Ajustes do celular ou nas Configurações do Windows, e guarde o arquivo onde preferir.'],
   ].map(([t, d]) => `<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
 
   // Passeio pelas telas
