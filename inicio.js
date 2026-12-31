@@ -161,7 +161,7 @@
     let d = 0;
     const t = setInterval(() => {
       d++;
-      multa.textContent = `${d} ${d === 1 ? 'dia' : 'dias'} × R$ 10,00 = ${real(d * 1000)}`;
+      multa.textContent = `${d} ${d === 1 ? 'dia' : 'dias'} × R$ 1,00 = ${real(d * 100)}`;
       if (d === 15) clearInterval(t);
     }, 85);
   });

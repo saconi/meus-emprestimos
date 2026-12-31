@@ -63,7 +63,7 @@
     <div class="cena" id="cena">
       <div class="entra"><img class="janela" src="imagens/claro-inicio.png" width="2070" height="1260" alt="Tela inicial do programa: total a receber, valor em atraso, agenda de cobranças, gráfico de lucro e maiores saldos"></div>
       <img class="fone" src="imagens/celular-inicio.png" width="540" height="1200" alt="Tela inicial do aplicativo no celular">
-      <div class="ficha-viva fv1" aria-hidden="true"><em>CL</em><span>Carlos Henrique vence hoje<b class="num">R$ 3.000,00</b></span></div>
+      <div class="ficha-viva fv1" aria-hidden="true"><em style="background:#d2ecee;color:#0c5860">AM</em><span>Ana Beatriz vence hoje<b class="num">R$ 224,00</b></span></div>
     </div>
   </div>
 </header>
@@ -103,7 +103,7 @@
     <ul class="fones">
       <li class="sobe" style="--i:0"><img class="fone" src="imagens/celular-inicio.png" width="540" height="1200" loading="lazy" decoding="async" alt="Tela inicial no celular: total a receber, valor em atraso e gráfico de lucro por mês"><h3>Lembrete de manhã</h3><p>Ligue nos Ajustes e o celular avisa quantas cobranças vencem, sem mostrar nomes.</p></li>
       <li class="sobe" style="--i:1"><img class="fone" src="imagens/celular-detalhes.png" width="540" height="1200" loading="lazy" decoding="async" alt="Detalhes de um empréstimo no celular, com o botão Lembrar pelo WhatsApp"><h3>Cobrança pelo WhatsApp</h3><p>Um toque abre a conversa com a mensagem pronta. Você confere e decide se envia.</p></li>
-      <li class="sobe" style="--i:2"><img class="fone" src="imagens/celular-relatorios.png" width="540" height="1200" loading="lazy" decoding="async" alt="Relatórios no celular em tema escuro, com o lucro de cada mês"><h3>Senha ou digital</h3><p>Tranque o app com senha e, no Android 11 ou mais novo, abra com a digital.</p></li>
+      <li class="sobe" style="--i:2"><img class="fone" src="imagens/celular-relatorios.png" width="540" height="1200" loading="lazy" decoding="async" alt="Relatórios no celular, com o lucro de cada mês"><h3>Senha ou digital</h3><p>Tranque o app com senha e, no Android 11 ou mais novo, abra com a digital.</p></li>
     </ul>
   </div>
 </section>
@@ -121,18 +121,18 @@
         </fieldset>
         <div class="par">
           <div class="todo"><label class="rot" for="valor">Valor emprestado</label><div class="caixa"><span>R$</span><input class="num" id="valor" inputmode="decimal" autocomplete="off" value="1.000,00" aria-describedby="erro"></div></div>
-          <div><label class="rot" for="taxa">Juros ao mês</label><div class="caixa"><input class="num" id="taxa" inputmode="decimal" autocomplete="off" value="10" aria-describedby="erro"><span>%</span></div></div>
+          <div><label class="rot" for="taxa">Juros ao mês</label><div class="caixa"><input class="num" id="taxa" inputmode="decimal" autocomplete="off" value="1" aria-describedby="erro"><span>%</span></div></div>
           <div id="bloco-n"><label class="rot" for="n">Parcelas</label><div class="caixa passo"><button type="button" id="menos" aria-label="Menos uma parcela">−</button><input class="num" id="n" inputmode="numeric" autocomplete="off" value="4" aria-describedby="erro"><button type="button" id="soma" aria-label="Mais uma parcela">+</button></div></div>
         </div>
         <p class="erro" id="erro" role="alert"></p>
-        <p class="como">Como os juros são calculados<b class="num" id="como">R$ 1.000,00 × 10% × 4 meses = R$ 400,00</b></p>
+        <p class="como">Como os juros são calculados<b class="num" id="como">R$ 1.000,00 × 1% × 4 meses = R$ 40,00</b></p>
       </form>
       <div class="conta">
         <p id="r-rot">Total a receber</p>
-        <p class="total num" id="r-total">R$ 1.400,00</p>
-        <p class="frase num" id="r-frase">4 parcelas de R$ 350,00</p>
+        <p class="total num" id="r-total">R$ 1.040,00</p>
+        <p class="frase num" id="r-frase">4 parcelas de R$ 260,00</p>
         <div class="divide" aria-hidden="true"><i id="b-p"></i><i id="b-j"></i></div>
-        <div class="partes num"><div><b id="r-p">R$ 1.000,00</b>emprestado</div><div><b id="r-j">R$ 400,00</b><span id="r-jr">de juros</span></div></div>
+        <div class="partes num"><div><b id="r-p">R$ 1.000,00</b>emprestado</div><div><b id="r-j">R$ 40,00</b><span id="r-jr">de juros</span></div></div>
         <ol class="parcelas num" id="lista"></ol>
         <p class="mais" id="mais"></p>
         <p class="so-leitor" id="fala" aria-live="polite"></p>
@@ -147,12 +147,12 @@
       <h2 class="sobe">O cliente pagou só uma parte? A conta continua certa.</h2>
       <p class="sub sobe">Num empréstimo em 1x, digite o que recebeu e renove. O que faltou passa para o mês seguinte com os juros, e você vê o resultado antes de salvar.</p>
       <ol class="barras num">
-        <li class="sobe"><p><span>O cliente devia</span><b>R$ 1.300,00</b></p><div class="barra" aria-hidden="true"><i style="width:69.9%"></i><i class="j" style="width:21%"></i></div><small>R$ 1.000,00 emprestados a 30% ao mês</small></li>
-        <li class="sobe"><p><span>Pagou</span><b>R$ 200,00</b></p><div class="barra" aria-hidden="true"><i style="width:14%"></i><i class="f" style="width:76.9%"></i></div><small>Faltaram R$ 1.100,00</small></li>
-        <li class="sobe"><p><span>No mês seguinte vence</span><b>R$ 1.430,00</b></p><div class="barra" aria-hidden="true"><i style="width:76.9%"></i><i class="j" style="width:23.1%"></i></div><small>R$ 1.100,00 mais 30%</small></li>
+        <li class="sobe"><p><span>O cliente devia</span><b>R$ 1.010,00</b></p><div class="barra" aria-hidden="true"><i style="width:98%"></i><i class="j" style="width:1.500%"></i></div><small>R$ 1.000,00 emprestados a 1% ao mês</small></li>
+        <li class="sobe"><p><span>Pagou</span><b>R$ 200,00</b></p><div class="barra" aria-hidden="true"><i style="width:19.8%"></i><i class="f" style="width:79.7%"></i></div><small>Faltaram R$ 810,00</small></li>
+        <li class="sobe"><p><span>No mês seguinte vence</span><b>R$ 818,10</b></p><div class="barra" aria-hidden="true"><i style="width:79.7%"></i><i class="j" style="width:1.500%"></i></div><small>R$ 810,00 mais 1%</small></li>
       </ol>
     </div>
-    <div class="moldura" id="moldura"><img src="imagens/receber.png" width="856" height="952" loading="lazy" decoding="async" alt="Janela de receber pagamento com R$ 200,00 digitados e o aviso: faltam R$ 1.100,00, que vão para o mês seguinte com 30%, R$ 1.430,00"></div>
+    <div class="moldura" id="moldura"><img src="imagens/receber.png" width="856" height="952" loading="lazy" decoding="async" alt="Janela de receber pagamento com R$ 200,00 digitados e o aviso: faltam R$ 810,00, que vão para o mês seguinte com 1%, R$ 818,10"></div>
   </div>
 </section>
 
@@ -160,7 +160,7 @@
   <div class="in">
     <h2 class="sobe">O resto do trabalho também está resolvido</h2>
     <ul class="recs">
-      <li class="sobe" data-vivo><figure class="multa" aria-hidden="true"><div><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i></div><span class="num" id="multa">15 dias × R$ 10,00 = R$ 150,00</span></figure><h3>Multa por atraso</h3><p>Defina um valor por dia. O programa conta os dias e sugere a multa na hora de receber.</p></li>
+      <li class="sobe" data-vivo><figure class="multa" aria-hidden="true"><div><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i></div><span class="num" id="multa">15 dias × R$ 1,00 = R$ 15,00</span></figure><h3>Multa por atraso</h3><p>Defina um valor por dia. O programa conta os dias e sugere a multa na hora de receber.</p></li>
       <li class="sobe" data-vivo><figure class="cal" aria-hidden="true"><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class=dia>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span class=novo>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span></figure><h3>Mudar vencimento</h3><p>O cliente pediu outra data? Mude só uma parcela ou todas as próximas.</p></li>
       <li class="sobe" data-vivo><figure class="pont" aria-hidden="true"><div><i style="--n:0"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:1"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:2"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:3"><svg class="traco" viewBox="0 0 24 24"><path d="M12 6v7M12 18v.01"/></svg></i><i style="--n:4"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:5"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i></div><span>5 de 6 pagos em dia</span></figure><h3>Ficha do cliente</h3><p>Contatos, empréstimos, quanto já pagou e se costuma pagar em dia.</p></li>
       <li class="sobe" data-vivo><figure class="desc-fig num" aria-hidden="true"><s>R$ 1.300,00</s><b>R$ 1.200,00</b></figure><h3>Desconto ao receber</h3><p>Perdoe uma parte da dívida e deixe registrado quanto foi.</p></li>
