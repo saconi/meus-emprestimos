@@ -5,25 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidade - Meus Empréstimos</title>
 <meta name="description" content="Política de privacidade do Meus Empréstimos para Android e Windows.">
-<style>
-:root{color-scheme:light dark;--fundo:light-dark(#fff,#0c1410);--tinta:light-dark(#10201a,#e8f1eb);--cinza:light-dark(#4a5a51,#a9bab0);--marca:light-dark(#16783c,#5fd08a)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fundo);color:var(--tinta);font:400 17px/1.6 "Segoe UI",system-ui,sans-serif}
-header{background:#0e5a2d;color:#fff;padding:32px 20px}
-header div,main{max-width:720px;margin:auto}
-header a{color:#fff}
-main{padding:24px 20px 64px}
-h1{font-size:32px;line-height:1.15;margin:12px 0 0}
-h2{font-size:22px;line-height:1.3;margin:36px 0 8px}
-p,ul{margin:0 0 12px}
-li{margin-bottom:8px}
-a{color:var(--marca)}
-.data{color:var(--cinza)}
-</style>
+<meta name="theme-color" content="#05261a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316783c'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3ER$%3C/text%3E%3C/svg%3E">
+<script>{let g;try{g=localStorage.getItem('animacoes')}catch{}if(g?g==='paradas':matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('parado')}</script>
+<link rel="stylesheet" href="estilo.css">
+<script src="movimento.js" defer></script>
 </head>
 <body>
-<header><div><a href="./">Meus Empréstimos</a><h1>Política de privacidade</h1></div></header>
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<nav class="topo" aria-label="Principal">
+  <div class="in">
+    <a class="nome" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#fff"/><text x="32" y="43" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29" fill="#16783c" text-anchor="middle">R$</text></svg>Meus Empréstimos</a>
+    <div class="links" id="links">
+      <a href="./#telas">O programa</a>
+      <a href="./#celular">No celular</a>
+      <a href="./#calculadora">Calculadora</a>
+      <a href="./#privacidade">Privacidade</a>
+      <a href="./#instalar">Instalar</a>
+      <a href="./#ajuda">Ajuda</a>
+      <a href="./#perguntas">Perguntas</a>
+    </div>
+    <a class="btn ouro" href="./#instalar">Baixar</a>
+    <button class="abre-menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+  </div>
+</nav>
+
+<header class="titulo escuro">
+  <div class="cedula" data-vivo data-x="0.85" data-y="0.5" data-raio="0.6" aria-hidden="true"></div>
+  <div class="in"><h1>Política de privacidade</h1></div>
+</header>
+<main class="texto-longo" id="conteudo">
 <p class="data">Meus Empréstimos para Android, versão 2.0.0 ou mais nova (io.github.saconi.meusemprestimos), e para Windows, versão 3.0.0 ou mais nova. Nesta página, "app" vale para os dois. Responsável: Rafael Saconi. Em vigor desde 31 de dezembro de 2026.</p>
 
 <p><strong>Não olhamos nem compartilhamos os seus dados.</strong> Eles ficam no servidor para o app funcionar para você, em qualquer computador ou celular em que entrar. Não vendemos dados, não mostramos anúncios e não usamos ferramentas de análise ou rastreamento.</p>
@@ -84,5 +95,16 @@ a{color:var(--marca)}
 <h2>Contato</h2>
 <p>Dúvidas e pedidos sobre privacidade: <a href="mailto:meusemprestimosapp@gmail.com">meusemprestimosapp@gmail.com</a>.</p>
 </main>
+<footer>
+  <div class="in">
+    <a class="nome" href="./">Meus Empréstimos</a>
+    <span>Desenvolvido por Rafael Saconi</span>
+    <span>© 2026</span>
+    <a href="privacidade.html">Privacidade</a>
+    <a href="excluir-conta.html">Excluir conta</a>
+    <a href="./#apoie">Apoiar pelo Pix</a>
+    <button type="button" id="pausar">Pausar animações</button>
+  </div>
+</footer>
 </body>
 </html>

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meus Empréstimos</title>
-<meta name="claude:search" content="Site de download do Meus Empréstimos, programa gratuito para Windows e Android que controla empréstimos, juros, parcelas e pagamentos. Página verde com fotos grandes do programa em tema claro e escuro, uma calculadora de juros simples que funciona na página, explicação da conta, da privacidade e da cópia dos dados, passos de instalação, perguntas frequentes e contribuição opcional por Pix. Landing page de software.">
+<meta name="claude:search" content="Site de download do Meus Empréstimos, programa gratuito para Windows e Android que controla empréstimos, juros, parcelas e pagamentos. Página verde-escura e dourada, animada, com desenhos de cédula e fotos do programa em tema claro e escuro, uma calculadora de juros simples que funciona na página, explicação da conta, da privacidade e da cópia dos dados, passos de instalação, perguntas frequentes e contribuição opcional por Pix. Landing page de software.">
 <meta name="description" content="Programa gratuito para Windows e Android que calcula juros, controla parcelas e mostra quem cobrar hoje. Seus dados ficam salvos na sua conta e você entra de qualquer computador ou celular.">
-<meta name="theme-color" content="#0e5a2d">
+<meta name="theme-color" content="#05261a">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://meusemprestimosapp.com.br/">
 <meta property="og:image" content="https://meusemprestimosapp.com.br/imagens/capa.png">
@@ -18,237 +18,18 @@
 <meta property="og:description" content="Calcula juros, controla parcelas e mostra quem cobrar hoje. Seus dados ficam salvos na sua conta, no computador e no celular.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316783c'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3ER$%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="imagens/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Figtree;src:url(imagens/figtree.woff2) format("woff2");font-weight:400 800;font-display:swap}
-:root{color-scheme:light dark;
-  --mata:#0e5a2d;--mata2:#0a4422;--folha:#16783c;--ouro:#f7cd57;
-  --fundo:light-dark(#ffffff,#0c1410);--menta:light-dark(#e6f3ea,#12231a);--papel:light-dark(#ffffff,#17271e);
-  --tinta:light-dark(#10201a,#e8f1eb);--cinza:light-dark(#4a5a51,#a9bab0);--linha:light-dark(#cfe0d5,#294034);
-  --marca:light-dark(#16783c,#5fd08a);--campo:light-dark(#8aa294,#5a7565)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--fundo);color:var(--tinta);font:400 17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
-ol,ul{list-style:none}
-h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(30px,3.8vw,48px);line-height:1.06;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-h3{font-size:20px;line-height:1.25;font-weight:700}
-a{color:inherit}
-img,svg{display:block;max-width:100%}
-img{height:auto}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
-.verde :focus-visible{outline-color:var(--ouro)}
-.faixa{padding-block:clamp(64px,8vw,120px);padding-inline:max(5vw,18px)}
-.in{max-width:1240px;margin-inline:auto}
-.verde{background:var(--mata);color:#fff}
-.menta{background:var(--menta)}
-.sub{color:var(--cinza);font-size:clamp(17px,1.5vw,20px);max-width:60ch;margin-top:16px}
-.verde .sub{color:#d3e9da}
-.num{font-variant-numeric:tabular-nums}
-.pular{position:absolute;left:-999px}
-.pular:focus{left:12px;top:12px;z-index:9;background:#fff;color:#10201a;padding:12px 18px;border-radius:8px}
-.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:12px;border:0;font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;transition:background-color .15s,transform .15s}
-.btn:active{transform:translateY(1px)}
-.btn svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.ouro{background:var(--ouro);color:#14251b}
-.ouro:hover{background:#ffdc78}
-.vazado{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
-.vazado:hover{box-shadow:inset 0 0 0 2px #fff}
-
-/* topo */
-nav{position:sticky;top:0;z-index:5;background:var(--mata);color:#fff;padding:12px max(5vw,18px);border-bottom:1px solid rgba(255,255,255,.14)}
-nav .in{display:flex;align-items:center;gap:28px}
-.marca{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto;white-space:nowrap}
-.marca svg{width:34px;height:34px;flex:none}
-.links{display:flex;gap:4px}
-.links a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 12px;border-radius:8px}
-.links a:hover{background:rgba(255,255,255,.12)}
-nav .btn{min-height:44px;padding:8px 18px;font-size:16px}
-@media(max-width:900px){.links{display:none}}
-
-/* capa */
-.capa{padding-top:clamp(40px,5vw,72px);padding-bottom:0;position:relative}
-.capa::after{content:"";position:absolute;inset:auto 0 0;height:clamp(60px,13vw,200px);background:var(--fundo)}
-.abre{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.abre p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:#dcefe2}
-.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.abre .ficha{margin-top:14px;font-size:15.5px;color:#c6e2cf}
-.ficha b{display:block;margin-top:4px;color:#fff;font-size:18px}
-.palco{position:relative;z-index:1;margin-top:clamp(32px,4.4vw,60px);padding-bottom:clamp(20px,3vw,44px)}
-.janela{border-radius:clamp(8px,1.2vw,16px);box-shadow:0 0 0 1px rgba(6,32,17,.18),0 2px 4px rgba(6,32,17,.16),0 28px 60px -12px rgba(6,32,17,.5)}
-.palco .grande{width:88%}
-.palco .pagar{position:absolute;right:0;bottom:0;width:31%}
-.celular{display:none}
-@media(max-width:820px){.abre{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){
-  .palco .grande{display:none}.palco .pagar{position:static;width:100%}.capa::after{height:220px}
-  .acoes .btn{width:100%}
-  .celular{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-top:16px;padding:12px 12px 12px 16px;border-radius:12px;background:var(--mata2);font-size:15.5px;line-height:1.35}
-  .celular button{flex:none;min-height:44px;padding:8px 14px;border-radius:9px;border:0;background:#fff;color:#10201a;font-weight:700;font-size:15.5px}
-}
-
-/* passeio pelas telas */
-.troca{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:36px}
-.abas{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px;margin:-4px}
-.abas::-webkit-scrollbar{display:none}
-.abas button,.tema button{flex:none;min-height:46px;border:0;border-radius:10px;background:transparent;padding:8px 18px;font-weight:600;color:var(--cinza);white-space:nowrap}
-.abas button:hover,.tema button:hover{color:var(--tinta)}
-.abas button[aria-selected=true]{background:var(--folha);color:#fff}
-.tema{display:flex;border-radius:12px;background:var(--menta);padding:3px}
-.tema button{min-height:44px;padding:6px 16px}
-.tema button[aria-pressed=true]{background:light-dark(#fff,#2f5540);color:var(--tinta);box-shadow:0 1px 3px rgba(6,32,17,.25)}
-.tela{margin-top:20px}
-.rolo{overflow-x:auto;border-radius:clamp(8px,1.2vw,16px);box-shadow:0 0 0 1px var(--linha),0 24px 50px -20px rgba(6,32,17,.4)}
-.rolo img{width:100%;border-radius:inherit}
-.legenda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:8px 40px;margin-top:26px;align-items:baseline}
-.legenda h3{font-size:clamp(20px,2vw,26px);letter-spacing:-.01em}
-.legenda p{color:var(--cinza)}
-.exemplo{margin-top:14px;font-size:14.5px;color:var(--cinza)}
-.arraste{display:none}
-@media(max-width:700px){.rolo img{width:880px;max-width:none}.arraste{display:inline}.legenda{grid-template-columns:minmax(0,1fr)}}
-
-/* celular */
-.fones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,5vw,72px);margin-top:44px}
-.fones img{width:100%;max-width:300px;border-radius:28px;box-shadow:0 0 0 7px #08341a,0 28px 50px -14px rgba(4,26,13,.7);margin:7px 7px 28px}
-.fones p,.verde .exemplo{color:#d3e9da}.fones p{margin-top:6px}.verde .exemplo{margin-top:36px;max-width:80ch}
-@media(max-width:760px){.fones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px}.fones li{flex:0 0 min(74vw,300px);scroll-snap-align:center}.fones img{width:calc(100% - 14px)}}
-
-/* calculadora */
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);margin-top:44px;border-radius:20px;overflow:hidden;background:var(--papel);box-shadow:0 0 0 1px var(--linha)}
-.calc form{padding:clamp(22px,3vw,40px);display:grid;gap:24px;align-content:start}
-.modo{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.modo label{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 12px;border-radius:10px;box-shadow:inset 0 0 0 1.5px var(--campo);font-weight:600;line-height:1.2;cursor:pointer}
-.modo label:has(:checked){background:var(--folha);color:#fff;box-shadow:none}
-.modo label:has(:focus-visible){outline:3px solid var(--marca);outline-offset:3px}
-.par{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
-.par .todo{grid-column:1/-1}
-.rot{display:block;font-weight:600;margin-bottom:8px}
-.caixa{display:flex;align-items:center;min-height:58px;border-radius:10px;box-shadow:inset 0 0 0 1.5px var(--campo);background:var(--fundo);padding-inline:16px;gap:8px}
-.caixa:focus-within{box-shadow:inset 0 0 0 2.5px var(--marca)}
-.caixa span{color:var(--cinza)}
-.caixa input{flex:1;width:100%;border:0;background:none;outline:0;font-size:22px;font-weight:700;padding:10px 0}
-.caixa button{flex:none;width:44px;height:44px;margin-inline:-8px;border:0;border-radius:8px;background:var(--menta);font-size:24px;line-height:1;font-weight:600}
-.caixa button:disabled{opacity:.4;cursor:default}
-.passo input{text-align:center}
-.como{background:var(--menta);border-radius:12px;padding:16px 18px;color:var(--cinza)}
-.como b{display:block;color:var(--tinta);font-size:18px}
-.erro:empty{display:none}
-.erro{color:light-dark(#b01818,#ff9a90);font-weight:600;font-size:15.5px}
-.conta{background:var(--mata);color:#fff;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column}
-.conta>p:first-child{color:#cfe8d7;font-weight:600}
-.conta.parada{opacity:.45}
-.total{font-size:clamp(42px,5.6vw,72px);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin-top:4px}
-.frase{color:#dcefe2;margin-top:8px;font-size:18px}
-.divide{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:3px;margin-top:26px}
-.divide i{background:#fff}.divide i+i{background:var(--ouro)}
-.partes{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:16px}
-.partes b{display:block;font-size:20px}
-.partes div+div{text-align:right;color:var(--ouro)}
-.parcelas{margin-top:26px;border-top:1px solid rgba(255,255,255,.22)}
-.parcelas li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.14)}
-.parcelas b{font-weight:700}
-.mais{padding-top:12px;color:#cfe8d7;font-size:15.5px}
-@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
-
-/* renovar */
-.renova{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(36px,6vw,96px);align-items:center}
-.caminho{margin-top:36px}
-.caminho li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:18px 0;border-top:1px solid var(--linha)}
-.caminho b{font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02em}
-.caminho span{font-size:18px;font-weight:600}
-.caminho small{grid-column:1/-1;font-size:16px;color:var(--cinza)}
-.caminho li:last-child b{color:var(--marca)}
-.moldura{background:var(--folha);border-radius:24px;padding:clamp(18px,4vw,52px)}
-.moldura img{border-radius:12px;box-shadow:0 24px 44px -14px rgba(4,26,13,.6)}
-@media(max-width:860px){.renova{grid-template-columns:minmax(0,1fr)}}
-
-/* recursos */
-.recs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(28px,4vw,64px);margin-top:44px}
-.recs li{padding:26px 0 30px;border-top:2px solid var(--tinta)}
-.recs p{color:var(--cinza);margin-top:8px}
-@media(max-width:900px){.recs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.recs{grid-template-columns:minmax(0,1fr)}.recs li{padding:20px 0 24px}}
-
-/* privacidade */
-.priv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,96px);align-items:center}
-.fatos{margin-top:34px;display:grid;gap:20px}
-.fatos li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:14px}
-.fatos svg{width:26px;height:26px;fill:none;stroke:var(--ouro);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.fatos p{color:#d3e9da;margin-top:2px}
-.fatos h3{font-size:19px}
-details p a{color:var(--marca);font-weight:600}
-@media(max-width:860px){.priv{grid-template-columns:minmax(0,1fr)}}
-
-/* instalar */
-.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
-.passos h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.01em;padding-top:18px;border-top:4px solid var(--marca)}
-.passos p{color:var(--cinza);margin-top:8px}
-.onde{margin-top:40px;font-size:clamp(20px,2vw,25px)}.onde+.passos{margin-top:18px}.alerta+.onde{margin-top:72px}
-.alerta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center;margin-top:48px;background:var(--papel);border-radius:18px;padding:clamp(20px,3vw,34px);box-shadow:0 0 0 1px var(--linha)}
-.alerta p{color:var(--cinza);margin-top:8px;max-width:64ch}
-.alerta p b{color:var(--tinta)}
-@media(max-width:760px){.passos,.alerta{grid-template-columns:minmax(0,1fr)}}
-
-/* ajuda */
-.socorro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:36px}
-.socorro p b{color:var(--tinta)}
-.conte{margin-top:22px;color:var(--cinza)}
-.conte a,.alerta p a{color:var(--marca);font-weight:600}
-.certo{background:var(--mata);color:#fff;border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:14px}
-.certo h3{font-size:clamp(22px,2vw,27px);letter-spacing:-.01em}
-.certo p{color:#dcefe2}
-.certo .chave{color:#fff;font-weight:700;font-size:18px;line-height:1.35;overflow-wrap:anywhere;user-select:all;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
-.certo .de{margin-top:-10px;font-size:15.5px}
-.certo .aviso:empty{display:none}
-.certo :focus-visible{outline-color:var(--ouro)}
-@media(max-width:860px){.socorro{grid-template-columns:minmax(0,1fr)}}
-
-/* perguntas */
-.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,80px)}
-details{border-top:1px solid var(--linha)}
-details:last-child{border-bottom:1px solid var(--linha)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:700;font-size:19px;line-height:1.3;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:11px;height:11px;margin-right:4px;border:solid var(--marca);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg);transition:transform .15s}
-details[open] summary::after{transform:translateY(3px) rotate(225deg)}
-details p{color:var(--cinza);padding-bottom:22px;max-width:66ch}
-@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
-
-/* apoio */
-.apoio{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
-.pix{background:var(--papel);border-radius:20px;padding:clamp(22px,3vw,36px);box-shadow:0 0 0 1px var(--linha)}
-.pix dt{color:var(--cinza);font-size:15.5px}
-.pix dd{font-weight:700;font-size:19px;margin-bottom:14px}
-.pix dd.chave{font-size:clamp(17px,1.6vw,21px);line-height:1.35;overflow-wrap:anywhere;user-select:all}
-.pix .btn{background:var(--folha);color:#fff;width:100%}
-.pix .btn:hover{background:#0f6431}
-.pix p:empty{display:none}.pix p{margin-top:10px;color:var(--cinza);font-size:15.5px}
-@media(max-width:760px){.apoio{grid-template-columns:minmax(0,1fr)}}
-
-/* fim */
-.fim .in{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between}
-footer{background:var(--mata2);color:#cfe5d6;padding:28px max(5vw,18px);font-size:15.5px}
-footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
-footer .marca{color:#fff}
-footer a:not(.marca){padding:10px 0}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+<script>{let g;try{g=localStorage.getItem('animacoes')}catch{}if(g?g==='paradas':matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('parado')}</script>
+<link rel="stylesheet" href="estilo.css">
+<script src="movimento.js" defer></script>
+<script src="inicio.js" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<nav aria-label="Principal">
+<nav class="topo" aria-label="Principal">
   <div class="in">
-    <a class="marca" href="#topo">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><text x="32" y="43" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29" fill="#16783c" text-anchor="middle">R$</text></svg>
-      Meus Empréstimos
-    </a>
-    <div class="links">
+    <a class="nome" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#fff"/><text x="32" y="43" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29" fill="#16783c" text-anchor="middle">R$</text></svg>Meus Empréstimos</a>
+    <div class="links" id="links">
       <a href="#telas">O programa</a>
       <a href="#celular">No celular</a>
       <a href="#calculadora">Calculadora</a>
@@ -258,77 +39,80 @@ footer a:not(.marca){padding:10px 0}
       <a href="#perguntas">Perguntas</a>
     </div>
     <a class="btn ouro" href="#instalar">Baixar</a>
+    <button class="abre-menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
   </div>
 </nav>
 
-<header class="capa faixa verde" id="topo">
-  <div class="in">
-    <div class="abre">
-      <h1>Saiba quem deve, quanto deve e quando vence.</h1>
-      <div>
-        <p>O Meus Empréstimos calcula os juros, controla as parcelas e mostra quem cobrar hoje. Você cria sua conta e entra do computador ou do celular. É gratuito, sem mensalidade.</p>
-        <div class="acoes">
-          <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            Baixar para Windows
-          </a>
-          <a class="btn vazado" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            Baixar para Android
-          </a>
-        </div>
-        <p class="ficha">Windows 10 e 11 de 64 bits: versão 3.0.0, 36 MB.<br>Android 8 ou mais novo: versão 2.0.0.<b id="baixados" class="num">Novo: a mesma conta no computador e no celular.</b></p>
-        <div class="celular">
-          <span>Quer usar no computador? Mande o link para lá.</span>
-          <button type="button" id="mandar">Enviar link</button>
-        </div>
+<header class="capa escuro" id="topo">
+  <div class="cedula" data-vivo data-x="0.74" data-y="0.5" data-raio="0.56" aria-hidden="true"></div>
+  <div class="in abre">
+    <div class="texto">
+      <h1><span><i>Saiba quem deve,</i></span> <span><i>quanto deve</i></span> <span><i>e quando vence.</i></span></h1>
+      <p>O Meus Empréstimos calcula os juros, controla as parcelas e mostra quem cobrar hoje. Você cria sua conta e entra do computador ou do celular. É gratuito, sem mensalidade.</p>
+      <div class="acoes">
+        <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Windows</a>
+        <a class="btn vazado" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Android</a>
+      </div>
+      <p class="ficha">Windows 10 e 11 de 64 bits: versão 3.0.0, 36 MB.<br>Android 8 ou mais novo: versão 2.0.0.<b id="baixados" class="num">Novo: a mesma conta no computador e no celular.</b></p>
+      <div class="convite" id="convite" hidden><span>Seu aparelho pede menos movimento.</span><button type="button">Ligar animações</button></div>
+      <div class="celular">
+        <span>Quer usar no computador? Mande o link para lá.</span>
+        <button type="button" id="mandar">Enviar link</button>
       </div>
     </div>
-    <div class="palco">
-      <img class="janela grande" src="imagens/claro-inicio.png" width="2070" height="1260" alt="Tela inicial do programa: total a receber, valor em atraso, agenda de cobranças, gráfico de lucro e maiores saldos">
-      <img class="janela pagar" src="imagens/quitar.png" width="856" height="952" alt="Janela de receber pagamento de uma parcela, com o aviso de que o empréstimo fica quitado">
+    <div class="cena" id="cena">
+      <div class="entra"><img class="janela" src="imagens/claro-inicio.png" width="2070" height="1260" alt="Tela inicial do programa: total a receber, valor em atraso, agenda de cobranças, gráfico de lucro e maiores saldos"></div>
+      <img class="fone" src="imagens/celular-inicio.png" width="540" height="1200" alt="Tela inicial do aplicativo no celular">
+      <div class="ficha-viva fv1" aria-hidden="true"><em>CL</em><span>Carlos Henrique vence hoje<b class="num">R$ 3.000,00</b></span></div>
     </div>
   </div>
 </header>
 
 <main id="conteudo">
-<section class="faixa" id="telas">
-  <div class="in">
-    <h2>Cada tela responde uma pergunta</h2>
-    <p class="sub">Escolha uma tela para ver de perto. O programa tem tema claro e escuro, e pode acompanhar o do Windows.</p>
-    <div class="troca">
-      <div class="abas" role="tablist" aria-label="Telas do programa" id="abas"></div>
+<section class="faixa telas" id="telas">
+  <div class="trilho" id="trilho"><div class="fixo" id="fixo"><div class="in">
+    <div class="cabeca">
+      <div><h2>Cada tela responde uma pergunta</h2>
+      <p class="sub">O programa tem tema claro e escuro, e pode acompanhar o do Windows.</p></div>
       <div class="tema" role="group" aria-label="Tema das fotos">
         <button type="button" data-tema="claro" aria-pressed="true">Claro</button>
         <button type="button" data-tema="escuro" aria-pressed="false">Escuro</button>
       </div>
     </div>
-    <div class="tela" role="tabpanel" id="painel" aria-labelledby="aba-emprestimos">
-      <div class="rolo" tabindex="0" aria-label="Foto da tela"><img id="foto" src="imagens/claro-emprestimos.png" width="2070" height="1260" loading="lazy" alt="Tela Empréstimos do programa no tema claro"></div>
-      <div class="legenda"><h3 id="leg-t">Como está cada empréstimo?</h3><p id="leg-d">Clique em um da lista e o resumo abre ao lado: saldo, próximo vencimento, multa e o botão para receber.</p></div>
-      <p class="exemplo"><span class="arraste">Arraste a foto para o lado para ver tudo. </span>Fotos do programa com nomes e valores inventados.</p>
+    <div class="passeio">
+      <div class="abas" role="tablist" aria-label="Telas do programa" id="abas"></div>
+      <div role="tabpanel" id="painel">
+        <div class="rolo" id="rolo" tabindex="0" aria-label="Foto da tela"><div class="pilha" id="pilha"></div></div>
+      </div>
+      <div class="legenda"><h3 id="leg-t"></h3><p id="leg-d"></p></div>
     </div>
-  </div>
+    <p class="nota" style="margin-top:16px">Fotos do programa com nomes e valores inventados.</p>
+  </div></div></div>
 </section>
 
-<section class="faixa verde" id="celular">
+<section class="faixa escuro" id="celular">
   <div class="in">
-    <h2>Seus dados vão com você</h2>
-    <p class="sub">Crie sua conta e tudo fica salvo no servidor. O que você anota no celular aparece no computador, e o contrário também. Trocou de aparelho? Entre com seu e-mail e senha, e seus clientes e empréstimos voltam. Sem internet, dá para continuar usando: as mudanças são enviadas quando a conexão voltar.</p>
+    <h2 class="sobe">Seus dados vão com você</h2>
+    <p class="sub sobe">Crie sua conta e tudo fica salvo no servidor. O que você anota no celular aparece no computador, e o contrário também. Trocou de aparelho? Entre com seu e-mail e senha, e seus clientes e empréstimos voltam. Sem internet, dá para continuar usando: as mudanças são enviadas quando a conexão voltar.</p>
+    <div class="conta-viva" id="demo" data-p="0" role="img" aria-label="Demonstração: um pagamento recebido no celular passa pela sua conta e aparece no computador">
+      <div class="ap ap-fone"><div class="tot">Total a receber<b class="num">R$ 4.040,00</b></div><ul><li><em>DL</em><div><b>Dona Lúcia</b><small class="num">R$ 1.040,00</small></div><div class="selo"><span>Vence hoje</span><span>Pago</span></div></li><li><em>CL</em><div><b>Carlos Lima</b><small class="num">R$ 3.000,00</small></div><div class="selo"><span>Vence amanhã</span></div></li></ul><div class="bt">Receber pagamento</div></div>
+      <div class="fio"><svg viewBox="0 0 100 40" preserveAspectRatio="none"><path class="base" pathLength="100" vector-effect="non-scaling-stroke" d="M4 20H96"/><path class="luz" pathLength="100" d="M4 20H96" vector-effect="non-scaling-stroke"/></svg><div class="nuvem"><svg class="traco" viewBox="0 0 24 24"><path d="M7 19a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 10.5 4.3 4.3 0 0 1 17.5 19zM9.5 14l2 2 3.500-3.500"/></svg></div></div>
+      <div class="ap ap-pc"><aside><i></i><i></i><i></i><i></i></aside><div><div class="tot">Total a receber<b class="num">R$ 4.040,00</b></div><ul><li><em>DL</em><div><b>Dona Lúcia</b><small class="num">R$ 1.040,00</small></div><div class="selo"><span>Vence hoje</span><span>Pago</span></div></li><li><em>CL</em><div><b>Carlos Lima</b><small class="num">R$ 3.000,00</small></div><div class="selo"><span>Vence amanhã</span></div></li></ul></div></div>
+    </div>
+    <p class="nota">Demonstração com nomes e valores inventados. Com internet e o programa aberto, a mudança leva cerca de um minuto para aparecer no outro aparelho.</p>
     <ul class="fones">
-      <li><img src="imagens/celular-inicio.png" width="540" height="1200" loading="lazy" alt="Tela inicial no celular: total a receber, valor em atraso e gráfico de lucro por mês"><h3>Lembrete de manhã</h3><p>Ligue nos Ajustes e o celular avisa quantas cobranças vencem, sem mostrar nomes.</p></li>
-      <li><img src="imagens/celular-detalhes.png" width="540" height="1200" loading="lazy" alt="Detalhes de um empréstimo no celular, com o botão Lembrar pelo WhatsApp"><h3>Cobrança pelo WhatsApp</h3><p>Um toque abre a conversa com a mensagem pronta. Você confere e decide se envia.</p></li>
-      <li><img src="imagens/celular-relatorios.png" width="540" height="1200" loading="lazy" alt="Relatórios no celular em tema escuro, com o lucro de cada mês"><h3>Senha ou digital</h3><p>Tranque o app com senha e, no Android 11 ou mais novo, abra com a digital.</p></li>
+      <li class="sobe" style="--i:0"><img class="fone" src="imagens/celular-inicio.png" width="540" height="1200" loading="lazy" decoding="async" alt="Tela inicial no celular: total a receber, valor em atraso e gráfico de lucro por mês"><h3>Lembrete de manhã</h3><p>Ligue nos Ajustes e o celular avisa quantas cobranças vencem, sem mostrar nomes.</p></li>
+      <li class="sobe" style="--i:1"><img class="fone" src="imagens/celular-detalhes.png" width="540" height="1200" loading="lazy" decoding="async" alt="Detalhes de um empréstimo no celular, com o botão Lembrar pelo WhatsApp"><h3>Cobrança pelo WhatsApp</h3><p>Um toque abre a conversa com a mensagem pronta. Você confere e decide se envia.</p></li>
+      <li class="sobe" style="--i:2"><img class="fone" src="imagens/celular-relatorios.png" width="540" height="1200" loading="lazy" decoding="async" alt="Relatórios no celular em tema escuro, com o lucro de cada mês"><h3>Senha ou digital</h3><p>Tranque o app com senha e, no Android 11 ou mais novo, abra com a digital.</p></li>
     </ul>
-    <p class="exemplo">Use a mesma conta no programa para Windows e no app para Android. Fotos com nomes e valores inventados.</p>
   </div>
 </section>
 
-<section class="faixa menta" id="calculadora">
+<section class="faixa sol" id="calculadora">
   <div class="in">
-    <h2>Faça a conta agora</h2>
-    <p class="sub">É a mesma conta de juros simples que o programa faz para cada empréstimo. O que você digitar aqui não sai desta página.</p>
-    <div class="calc">
+    <h2 class="sobe">Faça a conta agora</h2>
+    <p class="sub sobe">É a mesma conta de juros simples que o programa faz para cada empréstimo. O que você digitar aqui não sai desta página.</p>
+    <div class="calc sobe">
       <form id="form" novalidate>
         <fieldset class="modo">
           <legend class="rot">Como o cliente vai pagar</legend>
@@ -343,14 +127,15 @@ footer a:not(.marca){padding:10px 0}
         <p class="erro" id="erro" role="alert"></p>
         <p class="como">Como os juros são calculados<b class="num" id="como">R$ 1.000,00 × 10% × 4 meses = R$ 400,00</b></p>
       </form>
-      <div class="conta" aria-live="polite">
+      <div class="conta">
         <p id="r-rot">Total a receber</p>
         <p class="total num" id="r-total">R$ 1.400,00</p>
         <p class="frase num" id="r-frase">4 parcelas de R$ 350,00</p>
-        <div class="divide" aria-hidden="true"><i id="b-p" style="flex:1000"></i><i id="b-j" style="flex:400"></i></div>
+        <div class="divide" aria-hidden="true"><i id="b-p"></i><i id="b-j"></i></div>
         <div class="partes num"><div><b id="r-p">R$ 1.000,00</b>emprestado</div><div><b id="r-j">R$ 400,00</b><span id="r-jr">de juros</span></div></div>
         <ol class="parcelas num" id="lista"></ol>
         <p class="mais" id="mais"></p>
+        <p class="so-leitor" id="fala" aria-live="polite"></p>
       </div>
     </div>
   </div>
@@ -359,44 +144,50 @@ footer a:not(.marca){padding:10px 0}
 <section class="faixa">
   <div class="in renova">
     <div>
-      <h2>O cliente pagou só uma parte? A conta continua certa.</h2>
-      <p class="sub">Num empréstimo em 1x, digite o que recebeu e renove. O que faltou passa para o mês seguinte com os juros, e você vê o resultado antes de salvar.</p>
-      <ol class="caminho num">
-        <li><span>O cliente devia</span><b>R$ 1.300,00</b><small>R$ 1.000,00 emprestados a 30% ao mês</small></li>
-        <li><span>Pagou</span><b>R$ 200,00</b><small>Faltaram R$ 1.100,00</small></li>
-        <li><span>No mês seguinte vence</span><b>R$ 1.430,00</b><small>R$ 1.100,00 mais 30%</small></li>
+      <h2 class="sobe">O cliente pagou só uma parte? A conta continua certa.</h2>
+      <p class="sub sobe">Num empréstimo em 1x, digite o que recebeu e renove. O que faltou passa para o mês seguinte com os juros, e você vê o resultado antes de salvar.</p>
+      <ol class="barras num">
+        <li class="sobe"><p><span>O cliente devia</span><b>R$ 1.300,00</b></p><div class="barra" aria-hidden="true"><i style="width:69.9%"></i><i class="j" style="width:21%"></i></div><small>R$ 1.000,00 emprestados a 30% ao mês</small></li>
+        <li class="sobe"><p><span>Pagou</span><b>R$ 200,00</b></p><div class="barra" aria-hidden="true"><i style="width:14%"></i><i class="f" style="width:76.9%"></i></div><small>Faltaram R$ 1.100,00</small></li>
+        <li class="sobe"><p><span>No mês seguinte vence</span><b>R$ 1.430,00</b></p><div class="barra" aria-hidden="true"><i style="width:76.9%"></i><i class="j" style="width:23.1%"></i></div><small>R$ 1.100,00 mais 30%</small></li>
       </ol>
     </div>
-    <div class="moldura"><img src="imagens/receber.png" width="856" height="952" loading="lazy" alt="Janela de receber pagamento com R$ 200,00 digitados e o aviso: faltam R$ 1.100,00, que vão para o mês seguinte com 30%, R$ 1.430,00"></div>
+    <div class="moldura" id="moldura"><img src="imagens/receber.png" width="856" height="952" loading="lazy" decoding="async" alt="Janela de receber pagamento com R$ 200,00 digitados e o aviso: faltam R$ 1.100,00, que vão para o mês seguinte com 30%, R$ 1.430,00"></div>
   </div>
 </section>
 
 <section class="faixa menta">
   <div class="in">
-    <h2>O resto do trabalho também está resolvido</h2>
+    <h2 class="sobe">O resto do trabalho também está resolvido</h2>
     <ul class="recs">
-      <li><h3>Multa por atraso</h3><p>Defina um valor por dia. O programa conta os dias e sugere a multa na hora de receber.</p></li>
-      <li><h3>Mudar vencimento</h3><p>O cliente pediu outra data? Mude só uma parcela ou todas as próximas.</p></li>
-      <li><h3>Ficha do cliente</h3><p>Contatos, empréstimos, quanto já pagou e se costuma pagar em dia.</p></li>
-      <li><h3>Desconto ao receber</h3><p>Perdoe uma parte da dívida e deixe registrado quanto foi.</p></li>
-      <li><h3>Exportar para planilha</h3><p>No Windows, leve clientes, empréstimos, recebimentos e relatórios para o Excel.</p></li>
-      <li><h3>Senha na abertura</h3><p>Se quiser, o programa pede senha e se tranca sozinho: no computador, após 5 minutos sem uso; no celular, após 1 minuto fora do app.</p></li>
+      <li class="sobe" data-vivo><figure class="multa" aria-hidden="true"><div><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i></div><span class="num" id="multa">15 dias × R$ 10,00 = R$ 150,00</span></figure><h3>Multa por atraso</h3><p>Defina um valor por dia. O programa conta os dias e sugere a multa na hora de receber.</p></li>
+      <li class="sobe" data-vivo><figure class="cal" aria-hidden="true"><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class=dia>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span class=novo>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span></figure><h3>Mudar vencimento</h3><p>O cliente pediu outra data? Mude só uma parcela ou todas as próximas.</p></li>
+      <li class="sobe" data-vivo><figure class="pont" aria-hidden="true"><div><i style="--n:0"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:1"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:2"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:3"><svg class="traco" viewBox="0 0 24 24"><path d="M12 6v7M12 18v.01"/></svg></i><i style="--n:4"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i><i style="--n:5"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></i></div><span>5 de 6 pagos em dia</span></figure><h3>Ficha do cliente</h3><p>Contatos, empréstimos, quanto já pagou e se costuma pagar em dia.</p></li>
+      <li class="sobe" data-vivo><figure class="desc-fig num" aria-hidden="true"><s>R$ 1.300,00</s><b>R$ 1.200,00</b></figure><h3>Desconto ao receber</h3><p>Perdoe uma parte da dívida e deixe registrado quanto foi.</p></li>
+      <li class="sobe" data-vivo><figure class="plan" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i></figure><h3>Exportar para planilha</h3><p>No Windows, leve clientes, empréstimos, recebimentos e relatórios para o Excel.</p></li>
+      <li class="sobe" data-vivo><figure class="tranca" aria-hidden="true"><svg viewBox="0 0 64 64"><path class="arco" d="M20 32V21a12 12 0 0 1 24 0v11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><rect x="10" y="29" width="44" height="33" rx="9" fill="#f7cd57"/><circle cx="32" cy="45" r="5" fill="#14452a"/></svg><div><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i></div></figure><h3>Senha na abertura</h3><p>Se quiser, o programa pede senha e se tranca sozinho: no computador, após 5 minutos sem uso; no celular, após 1 minuto fora do app.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="faixa verde" id="privacidade">
+<section class="faixa escuro privado" id="privacidade">
   <div class="in priv">
     <div>
-      <h2>Seus clientes não são da conta de mais ninguém</h2>
-      <ul class="fatos" id="fatos"></ul>
+      <h2 class="sobe">Seus clientes não são da conta de mais ninguém</h2>
+      <ul class="fatos">
+        <li class="sobe" style="--i:0"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>Não olhamos nem compartilhamos seus dados</h3><p>Seus clientes e empréstimos servem só para o app funcionar para você. Não vendemos dados nem mostramos anúncios. Veja a <a href="privacidade.html">Política de privacidade</a>.</p></div></li>
+        <li class="sobe" style="--i:1"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>Cada conta vê só o que é dela</h3><p>O servidor só entrega os dados a quem entrou na conta. Eles viajam e ficam guardados com criptografia, nos servidores do Google.</p></div></li>
+        <li class="sobe" style="--i:2"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>Você pode excluir a conta</h3><p>No app, em Ajustes, Sua conta. Isso apaga seu cadastro e seus dados do servidor e do celular. <a href="excluir-conta.html">Veja como</a>.</p></div></li>
+        <li class="sobe" style="--i:3"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>Uma conta para o computador e o celular</h3><p>Entre com o mesmo e-mail e senha no Windows e no Android e veja os mesmos clientes e empréstimos.</p></div></li>
+        <li class="sobe" style="--i:4"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>Uma cópia só sua, onde você quiser</h3><p>Use Exportar meus dados, nos Ajustes do celular ou nas Configurações do Windows, e guarde o arquivo onde preferir.</p></div></li>
+      </ul>
     </div>
-    <svg viewBox="0 0 600 520" role="img" aria-label="Seu aparelho envia os dados para a sua conta no servidor, trancada com a sua senha">
+    <div data-vivo><svg viewBox="0 0 600 520" role="img" aria-label="Seu aparelho envia os dados para a sua conta no servidor, trancada com a sua senha">
       <defs><clipPath id="tl"><rect x="66" y="66" width="378" height="222" rx="6"/></clipPath></defs>
-      <ellipse cx="280" cy="406" rx="262" ry="20" fill="#0a4422"/>
+      <ellipse cx="280" cy="406" rx="262" ry="20" fill="#0b4a2a"/>
       <path d="M210 304h90l14 78H196z" fill="#9cc3aa"/><path d="M255 304h45l14 78h-59z" fill="#7dab8e"/>
       <rect x="150" y="378" width="210" height="16" rx="8" fill="#cfe5d6"/>
-      <rect x="50" y="50" width="410" height="258" rx="18" fill="#08341a"/>
+      <rect x="50" y="50" width="410" height="258" rx="18" fill="#02130c"/>
       <g clip-path="url(#tl)">
         <rect x="66" y="66" width="378" height="222" fill="#f3f7f4"/>
         <rect x="66" y="66" width="70" height="222" fill="#0e2a1c"/>
@@ -410,51 +201,53 @@ footer a:not(.marca){padding:10px 0}
         <g fill="#33483d"><rect x="192" y="164" width="92" height="8" rx="4"/><rect x="192" y="200" width="72" height="8" rx="4"/><rect x="192" y="236" width="104" height="8" rx="4"/><rect x="192" y="272" width="80" height="8" rx="4"/></g>
         <g><rect x="366" y="159" width="48" height="18" rx="9" fill="#fbdcdc"/><rect x="366" y="195" width="48" height="18" rx="9" fill="#fdecc8"/><rect x="366" y="231" width="48" height="18" rx="9" fill="#d5f0de"/><rect x="366" y="267" width="48" height="18" rx="9" fill="#d5f0de"/></g>
       </g>
-      <path d="M470 176c56 6 72 44 66 88" fill="none" stroke="#f7cd57" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/><path d="M524 254l12 16 13-14" fill="none" stroke="#f7cd57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M470 176c56 6 72 44 66 88" fill="none" stroke="#f7cd57" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13" class="rota"/><path d="M524 254l12 16 13-14" fill="none" stroke="#f7cd57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M392 296a14 14 0 0 1 14-14h46l18 20h94a14 14 0 0 1 14 14v96H392z" fill="#d9a92f"/>
       <path d="M392 330a12 12 0 0 1 12-12h162a12 12 0 0 1 12 12v86a14 14 0 0 1-14 14H406a14 14 0 0 1-14-14z" fill="#f7cd57"/>
-      <path d="M463 366v-10a22 22 0 0 1 44 0v10" fill="none" stroke="#14452a" stroke-width="7"/><rect x="452" y="364" width="66" height="46" rx="9" fill="#14452a"/><circle cx="485" cy="387" r="6" fill="#f7cd57"/>
+      <g class="cadeado"><path d="M463 366v-10a22 22 0 0 1 44 0v10" fill="none" stroke="#14452a" stroke-width="7"/><rect x="452" y="364" width="66" height="46" rx="9" fill="#14452a"/><circle cx="485" cy="387" r="6" fill="#f7cd57"/></g>
       <g fill="#fff" font-family="Figtree,Segoe UI,sans-serif" font-weight="700" font-size="21" text-anchor="middle"><text x="255" y="456">Seu aparelho</text><text x="485" y="468">Sua conta</text><text x="485" y="494">no servidor</text></g>
-    </svg>
+    </svg></div>
   </div>
 </section>
 
 <section class="faixa menta" id="instalar">
   <div class="in">
-    <h2>Instale em três passos</h2>
-    <h3 class="onde">No computador</h3>
-    <ol class="passos">
-      <li><h3>Baixe</h3><p>Clique em Baixar para Windows e salve o arquivo Instalar-MeusEmprestimos.exe.</p></li>
-      <li><h3>Instale</h3><p>Abra o arquivo e siga o assistente. Não pede senha de administrador nem outro programa.</p></li>
-      <li><h3>Comece</h3><p>Cadastre um cliente e lance o primeiro empréstimo. O programa já calcula o resto.</p></li>
-    </ol>
-    <div class="alerta">
-      <div><h3>O Windows mostrou um aviso?</h3><p>É esperado, porque o programa ainda não é certificado. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Se não resolver, veja a <a href="#ajuda">ajuda da instalação</a>.</p></div>
-      <a class="btn" style="background:var(--folha);color:#fff" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-        Baixar para Windows
-      </a>
+    <h2 class="sobe">Instale em três passos</h2>
+    <div class="sistemas" id="sistemas" role="group" aria-label="Onde você vai instalar" hidden>
+      <button type="button" data-sis="windows" aria-pressed="true">Windows</button>
+      <button type="button" data-sis="android" aria-pressed="false">Android</button>
     </div>
-    <h3 class="onde">No celular Android</h3>
-    <ol class="passos">
-      <li><h3>Baixe</h3><p>Abra este site no celular, toque em Baixar para Android e, se o navegador perguntar, confirme o download.</p></li>
-      <li><h3>Permita</h3><p>Abra o arquivo MeusEmprestimos.apk. O Android vai pedir para permitir instalações do navegador: toque em Configurações, ligue a chave e volte.</p></li>
-      <li><h3>Instale</h3><p>Toque em Instalar, depois em Abrir, e crie sua conta com e-mail e senha. Se quiser, desligue a permissão do navegador em seguida.</p></li>
-    </ol>
-    <div class="alerta">
-      <div><h3>O Android mostrou um aviso?</h3><p>Ele avisa porque o app vem deste site, e não da Play Store. Baixe só por aqui. Se não resolver, veja a <a href="#ajuda">ajuda da instalação</a>.</p></div>
-      <a class="btn" style="background:var(--folha);color:#fff" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-        Baixar para Android
-      </a>
+    <div class="sistema" id="sis-windows">
+      <h3>No computador</h3>
+      <ol class="passos">
+        <li class="sobe" style="--i:0"><h3>Baixe</h3><p>Clique em Baixar para Windows e salve o arquivo Instalar-MeusEmprestimos.exe.</p></li>
+        <li class="sobe" style="--i:1"><h3>Instale</h3><p>Abra o arquivo e siga o assistente. Não pede senha de administrador nem outro programa.</p></li>
+        <li class="sobe" style="--i:2"><h3>Comece</h3><p>Cadastre um cliente e lance o primeiro empréstimo. O programa já calcula o resto.</p></li>
+      </ol>
+      <div class="alerta">
+        <div><h3>O Windows mostrou um aviso?</h3><p>É esperado, porque o programa ainda não é certificado. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Se não resolver, veja a <a class="ligado" href="#ajuda">ajuda da instalação</a>.</p></div>
+        <a class="btn cheio" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Windows</a>
+      </div>
+    </div>
+    <div class="sistema" id="sis-android">
+      <h3>No celular Android</h3>
+      <ol class="passos">
+        <li class="sobe" style="--i:0"><h3>Baixe</h3><p>Abra este site no celular, toque em Baixar para Android e, se o navegador perguntar, confirme o download.</p></li>
+        <li class="sobe" style="--i:1"><h3>Permita</h3><p>Abra o arquivo MeusEmprestimos.apk. O Android vai pedir para permitir instalações do navegador: toque em Configurações, ligue a chave e volte.</p></li>
+        <li class="sobe" style="--i:2"><h3>Instale</h3><p>Toque em Instalar, depois em Abrir, e crie sua conta com e-mail e senha. Se quiser, desligue a permissão do navegador em seguida.</p></li>
+      </ol>
+      <div class="alerta">
+        <div><h3>O Android mostrou um aviso?</h3><p>Ele avisa porque o app vem deste site, e não da Play Store. Baixe só por aqui. Se não resolver, veja a <a class="ligado" href="#ajuda">ajuda da instalação</a>.</p></div>
+        <a class="btn cheio" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Android</a>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="faixa" id="ajuda">
   <div class="in">
-    <h2>Deu erro na instalação?</h2>
-    <p class="sub">Escolha o que apareceu na sua tela.</p>
+    <h2 class="sobe">Deu erro na instalação?</h2>
+    <p class="sub sobe">Escolha o que apareceu na sua tela.</p>
     <div class="socorro">
       <div>
         <details open><summary>“O Windows protegeu o computador”</summary><p>Na tela azul, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Isso só precisa ser feito ao abrir o instalador.</p></details>
@@ -466,9 +259,9 @@ footer a:not(.marca){padding:10px 0}
         <details><summary>No celular: “Não é permitido instalar apps desconhecidos desta fonte”</summary><p>Toque em <b>Configurações</b> nesse aviso, ligue <b>Permitir desta fonte</b> e volte. O nome muda um pouco conforme a marca do celular.</p></details>
         <details><summary>No celular: o Play Protect avisou sobre o app</summary><p>Confira se você baixou por este site. Se sim, toque em <b>Mais detalhes</b> e veja se há a opção de instalar mesmo assim. Se o celular não der essa opção, não force: conte para nós a mensagem que apareceu.</p></details>
         <details><summary>No celular: o Android diz que o desenvolvedor não é verificado</summary><p>O Google começou a pedir a verificação de quem cria aplicativos, e o Meus Empréstimos ainda não passou por ela. Alguns celulares podem bloquear a instalação ou pedir passos extras, com espera de um dia. Se acontecer com você, conte para nós a marca do celular e a mensagem.</p></details>
-        <p class="conte">Seu erro não está aqui? <a href="https://github.com/saconi/meus-emprestimos/issues/new" rel="noopener">Conte o que aconteceu no GitHub</a>. Precisa de uma conta grátis, e a mensagem fica pública: não escreva dados dos seus clientes.</p>
+        <p class="conte">Seu erro não está aqui? <a class="ligado" href="https://github.com/saconi/meus-emprestimos/issues/new" rel="noopener">Conte o que aconteceu no GitHub</a>. Precisa de uma conta grátis, e a mensagem fica pública: não escreva dados dos seus clientes.</p>
       </div>
-      <aside class="certo">
+      <aside class="certo escuro sobe">
         <h3>O programa ainda não é certificado</h3>
         <p>O Windows desconfia de programas sem certificado digital, que confirma quem é o autor. Ele é pago e precisa ser renovado. O Meus Empréstimos é gratuito e ainda não tem um, por isso o aviso aparece.</p>
         <p>Se quiser apoiar o projeto, contribua com qualquer valor pelo Pix. É opcional.</p>
@@ -505,185 +298,35 @@ footer a:not(.marca){padding:10px 0}
       <h2>Ajudou você? Apoie o projeto.</h2>
       <p class="sub">Uma contribuição pelo Pix, de qualquer valor, ajuda a manter as correções e as novas funções. É totalmente opcional.</p>
     </div>
-    <div class="pix">
+    <div class="pix sobe">
       <dl><dt>Chave Pix aleatória</dt><dd class="chave num">6f8ff83b-ae0a-40cc-9b0c-b28016c027b9</dd><dt>Favorecido</dt><dd>Rafael Saconi</dd></dl>
-      <button class="btn" type="button" data-pix="copiado">Copiar chave Pix</button>
+      <button class="btn cheio" type="button" data-pix="copiado">Copiar chave Pix</button>
       <p id="copiado" role="status"></p>
     </div>
   </div>
 </section>
 </main>
 
-<section class="faixa verde fim">
+<section class="faixa escuro fim">
+  <div class="cedula" data-vivo data-x="0.5" data-y="0.5" data-raio="0.62" aria-hidden="true"></div>
   <div class="in">
-    <h2>Coloque seus empréstimos em ordem hoje</h2>
-    <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-      Baixar para Windows
-    </a>
-    <a class="btn vazado" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-      Baixar para Android
-    </a>
+    <h2 class="sobe">Coloque seus empréstimos em ordem hoje</h2>
+    <div class="acoes sobe">
+      <a class="btn ouro" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/Instalar-MeusEmprestimos.exe"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Windows</a>
+      <a class="btn vazado" href="https://github.com/saconi/meus-emprestimos/releases/latest/download/MeusEmprestimos.apk"><svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Baixar para Android</a>
+    </div>
   </div>
 </section>
 <footer>
   <div class="in">
-    <a class="marca" href="#topo">Meus Empréstimos</a>
+    <a class="nome" href="#topo">Meus Empréstimos</a>
     <span>Desenvolvido por Rafael Saconi</span>
     <span>© 2026</span>
     <a href="privacidade.html">Privacidade</a>
     <a href="excluir-conta.html">Excluir conta</a>
     <a href="#apoie">Apoiar pelo Pix</a>
+    <button type="button" id="pausar">Pausar animações</button>
   </div>
 </footer>
-
-<script>
-{
-  const $ = id => document.getElementById(id);
-
-  $('fatos').innerHTML = [
-    ['Não olhamos nem compartilhamos seus dados', 'Seus clientes e empréstimos servem só para o app funcionar para você. Não vendemos dados nem mostramos anúncios. Veja a <a href="privacidade.html">Política de privacidade</a>.'],
-    ['Cada conta vê só o que é dela', 'O servidor só entrega os dados a quem entrou na conta. Eles viajam e ficam guardados com criptografia, nos servidores do Google.'],
-    ['Você pode excluir a conta', 'No app, em Ajustes, Sua conta. Isso apaga seu cadastro e seus dados do servidor e do celular. <a href="excluir-conta.html">Veja como</a>.'],
-    ['Uma conta para o computador e o celular', 'Entre com o mesmo e-mail e senha no Windows e no Android e veja os mesmos clientes e empréstimos.'],
-    ['Uma cópia só sua, onde você quiser', 'Use Exportar meus dados, nos Ajustes do celular ou nas Configurações do Windows, e guarde o arquivo onde preferir.'],
-  ].map(([t, d]) => `<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
-
-  // Passeio pelas telas
-  const telas = [
-    ['inicio', 'Início', 'Quem eu cobro hoje?', 'A agenda junta quem está atrasado, quem vence hoje e quem vence nos próximos 7 dias. No topo ficam o total a receber, o valor em atraso e o lucro do mês.'],
-    ['emprestimos', 'Empréstimos', 'Como está cada empréstimo?', 'Clique em um da lista e o resumo abre ao lado: saldo, próximo vencimento, multa e o botão para receber.'],
-    ['clientes', 'Clientes', 'Quanto cada pessoa me deve?', 'Telefone, documento, observações e o saldo devedor de cada cliente. A busca acha pelo nome, telefone ou CPF.'],
-    ['recebimentos', 'Recebimentos', 'O que já entrou?', 'Todos os pagamentos do período, separando o seu dinheiro que voltou do que é lucro.'],
-    ['relatorios', 'Relatórios', 'Quanto eu ganhei?', 'O lucro mês a mês em gráfico e tabela, com o total emprestado e recebido no ano.'],
-  ];
-  let atual = 1, tema = 'claro';
-  const abas = $('abas');
-  abas.innerHTML = telas.map(([k, nome], i) => `<button type="button" role="tab" id="aba-${k}" aria-controls="painel" aria-selected="false">${nome}</button>`).join('');
-  const mostrar = () => {
-    const [k, nome, t, d] = telas[atual];
-    $('foto').src = `imagens/${tema}-${k}.png`;
-    $('foto').alt = `Tela ${nome} do programa no tema ${tema}`;
-    $('leg-t').textContent = t;
-    $('leg-d').textContent = d;
-    $('painel').setAttribute('aria-labelledby', 'aba-' + k);
-    [...abas.children].forEach((b, i) => { b.setAttribute('aria-selected', i === atual); b.tabIndex = i === atual ? 0 : -1; });
-  };
-  mostrar();
-  // No celular a foto é mais larga que a tela: começa depois da barra lateral do programa.
-  const rolo = $('foto').parentNode;
-  rolo.scrollLeft = $('foto').clientWidth * .15;
-  abas.addEventListener('click', e => {
-    const i = [...abas.children].indexOf(e.target.closest('button'));
-    if (i >= 0) { atual = i; mostrar(); }
-  });
-  abas.addEventListener('keydown', e => {
-    const passo = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-    if (!passo) return;
-    e.preventDefault();
-    atual = (atual + passo + telas.length) % telas.length;
-    mostrar();
-    abas.children[atual].focus();
-  });
-  const temas = document.querySelectorAll('[data-tema]');
-  temas.forEach(b => b.addEventListener('click', () => {
-    tema = b.dataset.tema;
-    temas.forEach(x => x.setAttribute('aria-pressed', x === b));
-    mostrar();
-  }));
-
-  // Calculadora: em centavos e centésimos de %, com os mesmos arredondamentos do programa.
-  const real = c => (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const ler = t => {
-    t = t.trim().replace(/\s|R\$|%/g, '');
-    if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
-    else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
-    return /^\d+(\.\d*)?$/.test(t) ? Math.round(Number(t) * 100) : NaN;
-  };
-  const juros = (p, taxa, n) => Math.round(p * taxa * n / 10000);
-  const vence = i => {
-    const h = new Date(), d = new Date(h.getFullYear(), h.getMonth() + i, 1);
-    d.setDate(Math.min(h.getDate(), new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate()));
-    return d.toLocaleDateString('pt-BR');
-  };
-  const LINHAS = 6;
-  const calcular = () => {
-    const mensal = document.querySelector('[name=modo]:checked').value === 'mensal';
-    const p = ler($('valor').value), taxa = ler($('taxa').value), n = /^\d+$/.test($('n').value.trim()) ? Number($('n').value) : NaN;
-    $('bloco-n').hidden = mensal;
-    $('menos').disabled = n <= 1;
-    $('soma').disabled = n >= 60;
-    const erro = !(p > 0 && p <= 1e9) ? 'Digite um valor entre R$ 0,01 e R$ 10 milhões.'
-      : !(taxa >= 0 && taxa <= 10000) ? 'Digite juros entre 0% e 100%.'
-      : !mensal && !(n >= 1 && n <= 60) ? 'Digite de 1 a 60 parcelas.' : '';
-    $('erro').textContent = erro;
-    document.querySelector('.conta').classList.toggle('parada', !!erro);
-    if (erro) return;
-    const j = juros(p, taxa, mensal ? 1 : n);
-    let linhas;
-    if (mensal) {
-      $('r-rot').textContent = 'Juros por mês';
-      $('r-total').textContent = real(j);
-      $('r-frase').textContent = `todo mês, até o cliente devolver os ${real(p)}`;
-      $('r-jr').textContent = 'de juros por mês';
-      linhas = [1, 2, 3].map(i => [i, j]);
-      $('mais').textContent = 'Se ele devolver uma parte, os juros dos meses seguintes diminuem.';
-    } else {
-      const total = p + j, base = Math.floor(total / n), ultima = total - base * (n - 1);
-      $('r-rot').textContent = 'Total a receber';
-      $('r-total').textContent = real(total);
-      $('r-frase').textContent = n === 1 ? 'em uma vez, daqui a um mês' : `${n} parcelas de ${real(base)}` + (ultima === base ? '' : ` (a última de ${real(ultima)})`);
-      $('r-jr').textContent = 'de juros';
-      linhas = Array.from({ length: Math.min(n, LINHAS) }, (_, i) => [i + 1, i + 1 === n ? ultima : base]);
-      $('mais').textContent = n > LINHAS ? `E mais ${n - LINHAS} até ${vence(n)}.` : '';
-    }
-    const meses = mensal ? 1 : n;
-    $('como').textContent = `${real(p)} × ${(taxa / 100).toLocaleString('pt-BR')}% × ${meses} ${meses === 1 ? 'mês' : 'meses'} = ${real(j)}`;
-    $('r-p').textContent = real(p);
-    $('r-j').textContent = real(j);
-    $('b-p').style.flex = p;
-    $('b-j').style.flex = j;
-    $('b-j').hidden = !j;
-    $('lista').innerHTML = linhas.map(([i, v]) => `<li><span>${mensal ? 'Mês ' + i : i + 'ª parcela'}, ${vence(i)}</span><b>${real(v)}</b></li>`).join('');
-  };
-  $('form').addEventListener('input', calcular);
-  $('form').addEventListener('submit', e => e.preventDefault());
-  $('valor').addEventListener('blur', () => {
-    const v = ler($('valor').value);
-    if (v > 0) $('valor').value = (v / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2 });
-  });
-  const mudar = d => { $('n').value = Math.min(60, Math.max(1, (parseInt($('n').value, 10) || 1) + d)); calcular(); };
-  $('menos').addEventListener('click', () => mudar(-1));
-  $('soma').addEventListener('click', () => mudar(1));
-  calcular();
-
-  // Total real de downloads (Windows e Android), contado pelo GitHub. A partir de MINIMO, entra no lugar do aviso de novidade.
-  const MINIMO = 30;
-  fetch('https://api.github.com/repos/saconi/meus-emprestimos/releases?per_page=100')
-    .then(r => r.ok ? r.json() : [])
-    .then(versoes => {
-      const total = versoes.flatMap(v => v.assets).filter(a => /\.(exe|apk)$/.test(a.name)).reduce((n, a) => n + a.download_count, 0);
-      if (total < MINIMO) return;
-      $('baixados').textContent = total.toLocaleString('pt-BR') + ' downloads';
-    })
-    .catch(() => {});
-
-  document.querySelectorAll('[data-pix]').forEach(b => b.addEventListener('click', async () => {
-    const aviso = $(b.dataset.pix);
-    try {
-      await navigator.clipboard.writeText('6f8ff83b-ae0a-40cc-9b0c-b28016c027b9');
-      aviso.textContent = 'Chave copiada. Cole no aplicativo do seu banco.';
-    } catch { aviso.textContent = 'Não deu para copiar. Selecione a chave acima e copie.'; }
-  }));
-  $('mandar').addEventListener('click', async e => {
-    const botao = e.currentTarget, url = location.href.split('#')[0];
-    try {
-      if (navigator.share) await navigator.share({ title: 'Meus Empréstimos', url });
-      else { await navigator.clipboard.writeText(url); botao.textContent = 'Link copiado'; }
-    } catch (x) { if (x.name !== 'AbortError') botao.textContent = 'Copie do navegador'; }
-  });
-}
-</script>
 </body>
 </html>
